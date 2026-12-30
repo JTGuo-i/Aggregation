@@ -1,5 +1,5 @@
 ## Overview
-This repository contains R scripts, example data, and results of exposure-response function and the burden of PM<sub>2.5</sub>-related under-five-mortality (U5M).
+This repository contains R scripts, example data, and results of exposure-response function between PM<sub>2.5</sub> exposure and under-five-mortality (U5M).
 
 ## Files
 - `aggregated_function_condition.R`
@@ -17,9 +17,6 @@ This repository contains R scripts, example data, and results of exposure-respon
 - `ERF_sim_1000.RData`
   
   Results of the exposure-response function.
-- `Burden_country.RData`
- 
-  Estimated burden of U5M attributed to PM<sub>2.5</sub> exposure.
 
 ## Notes
 
@@ -40,8 +37,3 @@ This repository contains R scripts, example data, and results of exposure-respon
    - Column 1: PM<sub>2.5</sub> concentration values (μg/m<sup>3</sup>).
    - Column 2: Risk ratio (RR) referring to 0 μg/m<sup>3</sup>.
    - Column 3-1001: 999 simulated RR draws.
-4. `Burden_country.RData`
-   - `AN` - Attributable numbers.
-   - `AF` - Attributable fractions.
-  
-   Estimates are provided for the global level and for 204 individual countries or regions. 
